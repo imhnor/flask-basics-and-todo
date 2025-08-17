@@ -1,0 +1,34 @@
+CRUD opertaion: Create, Read, Update, Delete
+
+https://flask-sqlalchemy.readthedocs.io/en/stable/quickstart/
+pip install -U Flask-SQLAlchemy
+
+How to create db:
+python
+>>> from app import db, app
+>>> app.app_context().push()
+>>> db.create_all()
+
+To view dp drag db:
+https://inloop.github.io/sqlite-viewer/
+
+Install Extension in vsc:
+Jinja2 Snippet Kit
+
+
+<!--- <th scope="row">{{todo.Sno}}</th>  --> 
+<!--- 
+loop.index is a special Jinja variable available inside {% for ... %} loops in Flask/Jinja templates.
+It automatically gives the row number starting from 1, based on the loop’s position.
+So even if you delete a row, the numbering will always remain continuous:
+1, 2, 3, 4, ...  
+
+Use loop.index if you want continuous row numbers in your table.
+Use todo.Sno if you want to show the original database primary key/ID (even if gaps appear).
+-->
+
+Components in Bs:
+atlerts
+
+Base.html:
+Create a base.html that contains common layout code like header, navbar, footer, and Bootstrap imports. 

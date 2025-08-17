@@ -1,0 +1,32 @@
+run:
+https://pypi.org/project/virtualenv/#history -> pip install virtualenv
+
+                                    Environment Setup
+run:
+python -m venv venv
+cmd
+venv\Scripts\activate    
+pip install flask
+C:\Users\Mano\Desktop\anyways\Development\Flask\venv\Scripts\activate    
+
+Why do we use them?
+Virtual Environment (venv): It creates an isolated space where only the libraries of your specific project are installed. If you build multiple projects, each project has its own environment → so there are no conflicts.
+
+Flask install: Flask is a micro web framework that allows you to build web applications without too much boilerplate code.
+
+
+
+                                  Static Files (CSS, JS, Images)
+Folder structure:
+project/
+│ app.py
+│ templates/
+│     index.html
+│ static/
+│     style.css
+link in index.html :
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+Kyun karte hain?
+static/ folder: Har website ko CSS, JavaScript aur images chahiye hoti hain. Flask automatically serve karta hai static files yahan se.
+
+url_for('static', filename='...'): Dynamic way to link static files → hardcoded paths avoid karne ke liye.
